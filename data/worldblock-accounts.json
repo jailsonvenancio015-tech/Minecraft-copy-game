@@ -1,0 +1,50 @@
+{
+  "users": {
+    "WB-C43S6Q": {
+      "id": "WB-C43S6Q",
+      "handle": "lucas_h1",
+      "name": "Lucas Host",
+      "bio": "Explorador de World Block",
+      "profilePhoto": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABQklEQVR4AeyVsQ0CMQxFrVuCFWiYAFFRwAR0tEisQEHBDogB6JgACkomYCBQWhe2IivhzP8nuYh8cez/X+6GxXTyQY5BwB8KAA6AkAASAK4ArwA4APwI8grwCoArwCsADgDeX0AbPpwPO0EOfgM0EmhrEoDmuJ6XBGhF0NYkAM1xPS8J0IqgrUkAmuN6XhKgFUFb/z0BnqGuALPtSazY35ZihdeAl7dql5zVW8l59V0BvALZ8xQgu4PR/klAVMHs+0lAdgej/bsEvK9HseKyeYoV0Qat2iVn9VZy3vmuAF6B7HkKkN3BaP8kIKpg9v0kILuDuv/adXMCHveXRKJ2oNr3mwtQ21Dv9ylAb8XHdh4JGJsjvfshAb0VH9t5zQlYrecSidaCNReg9QDR+hQgqmD2/SQgu4PR/klAVMFf74+e/wUAAP//Mgg5GwAAAAZJREFUAwBCVUyQQcuEzgAAAABJRU5ErkJggg==",
+      "skinDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAC2UlEQVR4AeyasWsUQRTGv12LHFgoaYRwWAkqYhpFhBAQLDywjzYRbIIBK7EQlSBKxOIgSiKHKAqmCSlOEAQttDkU67MRS0njv2Az5h1s+HaKebfObWZ3mcAv92bfzJt537xNSGZSKF/zJ44YF/3HN4wLJXxwtypA8BWWvIAoQMkCVz58rIDKb1HJC4wVULLA/uG7LwxceM6Qun7Hi0+Lv/b2HVxIDBda/PlXK3Chjdf8lX8FBj//JC60BDW/KsDzu0twoU1QdX96b2kBLrQEXGPFp40P7VcrQBZ4evEhlrcvijlCbHk2atT821gC/NhcQW/h816qYsuzvQc1NsYSIMvv08evELJ2Ez4LCXCpMwehzonba087t9YT5v77OTBXnrXAzF57lDA8dmTPdNAhBg9eI8fiHQwIrK6ZHPYK7fbWBwPmyboBY/dX2oUqQIlVS3cUoJbbNsFFp6fOdQ1jx04PTIGZPb9hGHR7u3+sEDs7gIupFsAcOgwwG28MmKcvDRh7ga3deExv04Cx+1vt+ApYgvg3220gI4uWteUze1aRz1gBFdmIYMuIFRBM+jEnHk7/Ro6/3zFkbP/BXxgS2jSxAjSFvPzyU1/wClLu4FgBx9vfwByd3gbDPrGPzXwBU+7+lB+98RWgSZj2+/3EB9xeTnJcvZzAhd3/5vUEDvh/D/9jqwJoHZruj69A03dYyy9WgKZQ0/2xApq+w1p+sQI0hZrujxXQ9B3W8osVoCnUdH+sgKbtcNF8Jl4BZy9sGebkmVXDqAvks3+x+exfbDVAsQ4TF6DY9OF7RwHC70HYFXhXAN8tENtOh+8WiM13C8TOnf3LPQA7AJ/9i81n/2Lb/Qu2vQUoOF/lukcBKrcl+7ygWAH7LHjlpgteAbmzfznr57N/seUZQ2f/cg/AV9HgAvgm4Ds+CuCrYN3He1eA3Blg+G6B2OwTm+8WiB1aQG8BQifgO/8/AAAA//9A75kiAAAABklEQVQDAHMyFO/2HH1eAAAAAElFTkSuQmCC",
+      "skinModel": "classic",
+      "passwordSalt": "65a96b266df718bef03105ca0e69050b",
+      "passwordHash": "0958474b3a396cf5033c492a1b7bc5f07e1dbe1e7e4d251e53473d73090298391ab749dd0842ef0609ddbeb5e632af8935e26faae3ce1950783e97981d87e471",
+      "friends": [],
+      "incomingRequests": [],
+      "outgoingRequests": [],
+      "createdAt": 1795910684609,
+      "updatedAt": 1795910684609
+    },
+    "WB-2DL8TB": {
+      "id": "WB-2DL8TB",
+      "handle": "ana_g1",
+      "name": "Ana Guest",
+      "bio": "Explorador de World Block",
+      "profilePhoto": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABQklEQVR4AeyVsQ0CMQxFrVuCFWiYAFFRwAR0tEisQEHBDogB6JgACkomYCBQWhe2IivhzP8nuYh8cez/X+6GxXTyQY5BwB8KAA6AkAASAK4ArwA4APwI8grwCoArwCsADgDeX0AbPpwPO0EOfgM0EmhrEoDmuJ6XBGhF0NYkAM1xPS8J0IqgrUkAmuN6XhKgFUFb/z0BnqGuALPtSazY35ZihdeAl7dql5zVW8l59V0BvALZ8xQgu4PR/klAVMHs+0lAdgej/bsEvK9HseKyeYoV0Qat2iVn9VZy3vmuAF6B7HkKkN3BaP8kIKpg9v0kILuDuv/adXMCHveXRKJ2oNr3mwtQ21Dv9ylAb8XHdh4JGJsjvfshAb0VH9t5zQlYrecSidaCNReg9QDR+hQgqmD2/SQgu4PR/klAVMFf74+e/wUAAP//Mgg5GwAAAAZJREFUAwBCVUyQQcuEzgAAAABJRU5ErkJggg==",
+      "skinDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAC2UlEQVR4AeyasWsUQRTGv12LHFgoaYRwWAkqYhpFhBAQLDywjzYRbIIBK7EQlSBKxOIgSiKHKAqmCSlOEAQttDkU67MRS0njv2Az5h1s+HaKebfObWZ3mcAv92bfzJt537xNSGZSKF/zJ44YF/3HN4wLJXxwtypA8BWWvIAoQMkCVz58rIDKb1HJC4wVULLA/uG7LwxceM6Qun7Hi0+Lv/b2HVxIDBda/PlXK3Chjdf8lX8FBj//JC60BDW/KsDzu0twoU1QdX96b2kBLrQEXGPFp40P7VcrQBZ4evEhlrcvijlCbHk2atT821gC/NhcQW/h816qYsuzvQc1NsYSIMvv08evELJ2Ez4LCXCpMwehzonba087t9YT5v77OTBXnrXAzF57lDA8dmTPdNAhBg9eI8fiHQwIrK6ZHPYK7fbWBwPmyboBY/dX2oUqQIlVS3cUoJbbNsFFp6fOdQ1jx04PTIGZPb9hGHR7u3+sEDs7gIupFsAcOgwwG28MmKcvDRh7ga3deExv04Cx+1vt+ApYgvg3220gI4uWteUze1aRz1gBFdmIYMuIFRBM+jEnHk7/Ro6/3zFkbP/BXxgS2jSxAjSFvPzyU1/wClLu4FgBx9vfwByd3gbDPrGPzXwBU+7+lB+98RWgSZj2+/3EB9xeTnJcvZzAhd3/5vUEDvh/D/9jqwJoHZruj69A03dYyy9WgKZQ0/2xApq+w1p+sQI0hZrujxXQ9B3W8osVoCnUdH+sgKbtcNF8Jl4BZy9sGebkmVXDqAvks3+x+exfbDVAsQ4TF6DY9OF7RwHC70HYFXhXAN8tENtOh+8WiM13C8TOnf3LPQA7AJ/9i81n/2Lb/Qu2vQUoOF/lukcBKrcl+7ygWAH7LHjlpgteAbmzfznr57N/seUZQ2f/cg/AV9HgAvgm4Ds+CuCrYN3He1eA3Blg+G6B2OwTm+8WiB1aQG8BQifgO/8/AAAA//9A75kiAAAABklEQVQDAHMyFO/2HH1eAAAAAElFTkSuQmCC",
+      "skinModel": "classic",
+      "passwordSalt": "33ba591e8da4375846d2fb24a57e0ca5",
+      "passwordHash": "e7fc4b23aa2a8918b3127c1a019f55ac64f7350be762030ec56b64f1bbb2250772090bb837ccadb20a89306a3e569f711337a2ff0659ec159bfc5d72bec0bdf9",
+      "friends": [],
+      "incomingRequests": [],
+      "outgoingRequests": [],
+      "createdAt": 1795910804311,
+      "updatedAt": 1795910804311
+    }
+  },
+  "handleIndex": {
+    "lucas_h1": "WB-C43S6Q",
+    "ana_g1": "WB-2DL8TB"
+  },
+  "sessions": {
+    "1ceb400f6c86c22c7e32c6fe171c160749d7ce98fcddd94501b09245808b0e67": {
+      "userId": "WB-C43S6Q",
+      "createdAt": 1795910684609
+    },
+    "8cefd23ba61336f69e4ed232a4d2b806faabc1162618e47a44aaaaa5c7e9a567": {
+      "userId": "WB-2DL8TB",
+      "createdAt": 1795910804311
+    }
+  }
+}

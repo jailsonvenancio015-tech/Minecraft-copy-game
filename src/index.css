@@ -1,0 +1,296 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --mc-stone-bg: #727272;
+  --mc-stone-hover: #7d86a4;
+  --mc-panel-bg: #c6c6c6;
+  --mc-slot-bg: #8b8b8b;
+  --mc-dark-bg: rgba(15, 23, 42, 0.94);
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  user-select: none;
+  background: #0f172a;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.mc-font {
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 0.02em;
+}
+
+.mc-shadow-text {
+  text-shadow: 2px 2px 0 #1b1b1b;
+}
+
+/* V49 / V55 Menu Vignette & Main Menu Buttons (No backdrop-filter over WebGL) */
+.menu-vig {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  background:
+    radial-gradient(circle at 72% 45%, rgba(15, 23, 42, 0.08) 0%, rgba(2, 6, 23, 0.65) 75%, rgba(2, 6, 23, 0.86) 100%),
+    linear-gradient(90deg, rgba(2, 6, 23, 0.82) 0%, rgba(2, 6, 23, 0.25) 45%, rgba(2, 6, 23, 0.45) 100%);
+}
+
+@layer components {
+  .mbtn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #f8fafc;
+    text-align: left;
+    background: rgba(15, 23, 42, 0.86);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+    transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease, border-color 140ms ease;
+  }
+
+  .mbtn:hover:not(:disabled) {
+    transform: translateX(5px);
+    background: rgba(16, 185, 129, 0.28);
+    border-color: rgba(52, 211, 153, 0.85);
+  }
+
+  .mbtn.main {
+    background: linear-gradient(135deg, #10b981, #059669);
+    border-color: #6ee7b7;
+    color: #ffffff;
+    font-size: 15px;
+    padding: 13px 16px;
+  }
+
+  .mbtn.main:hover:not(:disabled) {
+    background: linear-gradient(135deg, #34d399, #10b981);
+  }
+
+  .qchip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #e2e8f0;
+    background: #1e293b;
+    border: 1px solid #334155;
+    cursor: pointer;
+    transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+  }
+
+  .qchip:hover {
+    background: #0f766e;
+    border-color: #34d399;
+    color: #ffffff;
+  }
+
+  .qchip.active {
+    background: #059669;
+    border-color: #6ee7b7;
+    color: #ffffff;
+  }
+
+  /* Authentic Minecraft Java Bevel Stone Button */
+  .mc-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    background-color: #475569;
+    color: #f8fafc;
+    font-weight: 700;
+    text-shadow: 1px 1px 0 #0f172a;
+    border-top: 2px solid #94a3b8;
+    border-left: 2px solid #94a3b8;
+    border-right: 2px solid #1e293b;
+    border-bottom: 2px solid #0f172a;
+    outline: 1.5px solid #020617;
+    border-radius: 6px;
+    padding: 0.45rem 0.85rem;
+    cursor: pointer;
+    transition: background-color 100ms ease, color 100ms ease, border-color 100ms ease;
+  }
+
+  .mc-btn:hover:not(:disabled) {
+    background-color: #334155;
+    border-top-color: #cbd5e1;
+    border-left-color: #cbd5e1;
+    color: #fde68a;
+  }
+
+  .mc-btn:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+
+  .mc-btn:disabled {
+    opacity: 0.48;
+    cursor: not-allowed;
+  }
+
+  .mc-btn-green {
+    background-color: #059669;
+    border-top-color: #6ee7b7;
+    border-left-color: #6ee7b7;
+    border-right-color: #065f46;
+    border-bottom-color: #064e3b;
+  }
+
+  .mc-btn-green:hover:not(:disabled) {
+    background-color: #10b981;
+    border-top-color: #a7f3d0;
+    border-left-color: #a7f3d0;
+    color: #ffffff;
+  }
+
+  .mc-btn-red {
+    background-color: #991b1b;
+    border-top-color: #f87171;
+    border-left-color: #f87171;
+    border-right-color: #7f1d1d;
+    border-bottom-color: #450a0a;
+  }
+
+  .mc-btn-red:hover:not(:disabled) {
+    background-color: #b91c1c;
+    color: #ffffff;
+  }
+
+  /* Classic Light Gray Minecraft GUI Panel */
+  .mc-panel {
+    background-color: #c6c6c6;
+    color: #1f2937;
+    border-top: 3px solid #ffffff;
+    border-left: 3px solid #ffffff;
+    border-right: 3px solid #555555;
+    border-bottom: 3px solid #555555;
+    outline: 2px solid #000000;
+  }
+
+  /* V55 Slate Dark Modal Panel (no backdrop-blur over WebGL) */
+  .mc-dark-panel {
+    background-color: rgba(15, 23, 42, 0.96);
+    color: #f1f5f9;
+    border: 2px solid #334155;
+    border-radius: 16px;
+    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.72);
+  }
+
+  .mc-slot {
+    background-color: #8b8b8b;
+    border-top: 2px solid #373737;
+    border-left: 2px solid #373737;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+  }
+
+  .mc-slot-active {
+    background-color: #a6a6a6;
+    border-top: 2px solid #facc15;
+    border-left: 2px solid #facc15;
+    border-right: 2px solid #fef08a;
+    border-bottom: 2px solid #fef08a;
+    box-shadow: 0 0 0 2px #111111;
+  }
+
+  .mc-input {
+    background-color: #020617;
+    color: #f8fafc;
+    border: 1.5px solid #475569;
+    border-radius: 8px;
+    padding: 0.45rem 0.65rem;
+    outline: none;
+  }
+
+  .mc-input:focus {
+    border-color: #34d399;
+  }
+}
+
+/* V55 Underwater / Status Overlays */
+#water-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 8;
+  transition: opacity 250ms ease;
+  background: radial-gradient(circle at 50% 35%, rgba(14, 165, 233, 0.22), rgba(2, 132, 199, 0.45) 65%, rgba(2, 24, 58, 0.78) 100%);
+}
+
+#water-rays {
+  position: absolute;
+  inset: -15%;
+  background: repeating-linear-gradient(
+    112deg,
+    rgba(186, 230, 253, 0) 0 42px,
+    rgba(186, 230, 253, 0.14) 56px,
+    rgba(186, 230, 253, 0) 74px
+  );
+  pointer-events: none;
+}
+
+#fire-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 8;
+  background: radial-gradient(circle at 50% 60%, transparent 45%, rgba(234, 88, 12, 0.45) 85%, rgba(185, 28, 28, 0.75) 100%);
+}
+
+#heal-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 8;
+  background: radial-gradient(circle at 50% 50%, transparent 55%, rgba(16, 185, 129, 0.28) 100%);
+}
+
+.effect-chip {
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #f8fafc;
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+body.hud-hidden .hud-hideable {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Pixelated image rendering for 16x16 & 64x64 skins/textures */
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Custom crisp scrollbar inside modals */
+.mc-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.mc-scroll::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+.mc-scroll::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}

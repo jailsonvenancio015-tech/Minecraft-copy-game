@@ -1,0 +1,6 @@
+{
+  "name": "World Block Java Edition",
+  "description": "Jogo voxel 3D completo estilo Minecraft Java Edition com criativo, sobrevivência, criador de blocos, skins 64x64/64x32 em tempo real, contas, amigos e multiplayer hospedado ao vivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
